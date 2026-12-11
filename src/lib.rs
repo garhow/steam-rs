@@ -41,7 +41,7 @@
 //!
 //!     let player_summaries = steam.get_player_summaries(steam_ids).await.unwrap();
 //!
-//!     // Print the recieved information about the players.
+//!     // Print the received information about the players.
 //!     for player in player_summaries {
 //!         println!(
 //!             "{:?}'s SteamID is {:?}",
